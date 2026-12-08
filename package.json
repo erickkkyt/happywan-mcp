@@ -1,0 +1,30 @@
+{
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "erickkkyt",
+  "homepage": "https://beatapi.io/happywan-api",
+  "name": "@erickkkyt/happywan-mcp",
+  "type": "module",
+  "mcpName": "io.github.erickkkyt/happywan-mcp",
+  "bin": {
+    "happywan-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "server.json"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.76"
+  },
+  "description": "Five HappyWan video and pricing tools for MCP clients",
+  "repository": "https://github.com/erickkkyt/happywan-mcp",
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "@types/node": "^18.19.0"
+  }
+}

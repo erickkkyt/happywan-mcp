@@ -1,0 +1,12 @@
+runtime: container
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      BEATAPI_API_KEY:
+        type: string
+        description: BeatAPI key for generation and task lookup. Cost estimates work without it.
+        format: password
+  commandFunction: |-
+    (config) => ({ command: "node", args: ["/app/dist/index.js"], env: config.BEATAPI_API_KEY ? { BEATAPI_API_KEY: config.BEATAPI_API_KEY } : {} })
